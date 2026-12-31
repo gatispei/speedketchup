@@ -49,7 +49,8 @@ Prebuilt executables for some platforms:
   plan will not help, and a cheaper one may give you the same
 - **was it the internet?** - when a video call broke up or a game lagged, look back at what the
   connection was doing at that time, rather than guessing between the provider, the Wi-Fi and
-  the device
+  the device. When it was slow because somebody was using it, [FlowKetchup](https://github.com/gatispei/flowketchup),
+  its sibling, shows which device it was and where the traffic went
 - **keeping an eye on a place you are not at** - a parents' home, a holiday house or a small
   office, know that its connection works and how well, without being there
 
